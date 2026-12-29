@@ -14,4 +14,4 @@ Projeto em equipe em Java: ingressos, bomboniere, autenticação e avaliações.
 Fui responsável pelos módulos de usuários e avaliações.
 
 ## Contato
-[LinkedIn](https://www.linkedin.com/in/joséfverasneto) · josenetofv10@gmail.com
+[LinkedIn](https://www.linkedin.com/in/josefverasneto) · josenetofv10@gmail.com
