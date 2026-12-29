@@ -1,16 +1,16 @@
-## Hi there 👋
+# Oi, eu sou [Nome] 👋
 
-<!--
-**josenetofv/josenetofv** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de Engenharia de Computação na Universidade Federal do Ceará.
 
-Here are some ideas to get you started:
+## Tecnologias
+C++ · Java · Python (NumPy, pandas, Matplotlib) · Git/GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projetos
+**Simulador de Redes Sem Fio (GTEL/UFC)**
+Modelagem em C++, análise em Python e relatório técnico.
+
+**Sistema de Gestão de Cinema**
+Projeto em equipe em Java: ingressos, bomboniere, autenticação e avaliações.
+
+## Contato
+[LinkedIn](linkedin.com/in/joséfverasneto) · [josenetofv10@gmail.com]
