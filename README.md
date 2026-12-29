@@ -1,4 +1,4 @@
-# Oi, eu sou [Nome] 👋
+# Olá, eu sou José Neto👋
 
 Estudante de Engenharia de Computação na Universidade Federal do Ceará.
 
